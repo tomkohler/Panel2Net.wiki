@@ -1,5 +1,5 @@
 '''Scorebug Configuration + Usage Manual © 2017, Thomas Kohler'''
-# Verify Package Content
+Verify Package Content
 
 {| style="border-spacing:0;width:6.2611in;"
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
@@ -17,7 +17,7 @@
 |-
 |}
 
-# Configure the Scorebug (you need to do this only ONCE)
+Configure the Scorebug (you need to do this only ONCE)
 
 {| style="border-spacing:0;width:6.2611in;"
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
@@ -79,7 +79,7 @@
 
 
 
-# Connect the Scorebug
+Connect the Scorebug
 
 
 
@@ -141,14 +141,14 @@
 |}
 
 
-# Demo
+Demo
 
 
 
 Here’s a working demo on youtube: [https://youtu.be/y6miNYHFPcM https://youtu.be/y6miNYHFPcM]
 
 
-# Troubleshooting
+Troubleshooting
 
 
 
@@ -157,8 +157,8 @@ Here’s a working demo on youtube: [https://youtu.be/y6miNYHFPcM https://youtu.
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 || Scorebug not visible on internet
 || # Check that Scorebug is powered up (look that the LEDs are blinking)
-# Check that your modem or your Wifi is up and running (i.e. with Laptop)
-# Contact Support
+Check that your modem or your Wifi is up and running (i.e. with Laptop)
+Contact Support
 
 
 
