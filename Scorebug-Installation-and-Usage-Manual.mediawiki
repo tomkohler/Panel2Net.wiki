@@ -41,12 +41,12 @@
 || [[https://imgur.com/iC9M48t.png]]
 || [[https://imgur.com/suijxHp.png]]
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
-| colspan="2" | 3b) If you use a Wifi streaming, then connect the Ethernet Cable first to the 4G Modem (in one of the yellow plugs) then to the Scorebug
+| colspan="2" | 3b) If you use for streaming a Wifi connection supplied by your internet provider (no 4G modem), then we first need to share your Wifi connection with the Ethernet port where we will hook up the Scorebug for configuration
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
+|| [[https://www.windowscentral.com/how-turn-your-windows-10-pc-wireless-hotspot]]
 || [[https://imgur.com/iC9M48t.png]]
-|| [[Image:.png]]
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
-| colspan="2" | 3c) If you use an Ethernet cable for streaming, then connect the Ethernet Cable from your wall connection to the Hub and a 2 second Ethernet Cable from the Hub to the Scorebug (Hub is not included in the package)
+| colspan="2" | 3c) If you use an Ethernet cable for streaming, then connect the Ethernet Cable from your wall connection to the Hub and a 2 second Ethernet Cable from the Hub to the Scorebug (Hub is not included in the basic package)
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 || [[Image:Picture 15.png|top]]
 || [[Image:Picture 18.png|top]]
