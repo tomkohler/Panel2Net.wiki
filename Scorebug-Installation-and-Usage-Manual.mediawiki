@@ -80,7 +80,7 @@
 
 
 
-'''3. Connect the Scorebug'''
+'''3. Connect the Scorebug to Console'''
 
 
 
@@ -111,8 +111,8 @@
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 | colspan="2" | Step 1 for SwissTiming: Connect the Scorebug to Console with DB Connector as in Neuchatel(the Y cable is needed in order to connect the Scorebug and the Panel in the venue)
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
-|| [[https://imgur.com/3PMYIbu.png]]
 || [[https://imgur.com/tTX25MG.png]]
+|| [[https://imgur.com/3PMYIbu.png]]
 |-
 |}
 
