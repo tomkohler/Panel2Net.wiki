@@ -123,7 +123,7 @@
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 | colspan="2" | Step 1 for SwissTiming: Connect the Scorebug to Console with SCB Connector as in Monthey(the Y cable is needed in order to connect the Scorebug and the Panel in the venue)
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
-|| [[https://imgur.com/RyD1RQV.png]]
+|| [[https://imgur.com/uvxsSeE.png]]
 || [[https://imgur.com/UnCEshs.png]]
 |-
 |}
