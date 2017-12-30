@@ -1,6 +1,6 @@
 '''Scorebug Configuration + Usage Manual © 2017, Thomas Kohler'''
 
-'''Verify Package Content'''
+'''1. Verify Package Content'''
 
 {| style="border-spacing:0;width:6.2611in;"
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
@@ -18,7 +18,7 @@
 |-
 |}
 
-Configure the Scorebug (you need to do this only ONCE)
+'''2. Configure the Scorebug (you need to do this only ONCE)'''
 
 {| style="border-spacing:0;width:6.2611in;"
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
@@ -80,7 +80,7 @@ Configure the Scorebug (you need to do this only ONCE)
 
 
 
-Connect the Scorebug
+'''3. Connect the Scorebug'''
 
 
 
@@ -142,14 +142,14 @@ Connect the Scorebug
 |}
 
 
-Demo
+'''4. See Demo'''
 
 
 
-Here’s a working demo on youtube: [https://youtu.be/y6miNYHFPcM https://youtu.be/y6miNYHFPcM]
+Youtube: [https://youtu.be/y6miNYHFPcM https://youtu.be/y6miNYHFPcM]
 
 
-Troubleshooting
+'''5. Troubleshooting'''
 
 
 
