@@ -124,7 +124,7 @@
 | colspan="2" | Step 1 for SwissTiming: Connect the Scorebug to Console with SCB Connector as in Monthey(the Y cable is needed in order to connect the Scorebug and the Panel in the venue)
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 || [[https://imgur.com/RyD1RQV.png]]
-|| [[Image:Picture 36.png|top]]
+|| [[https://imgur.com/UnCEshs.png]]
 |-
 |}
 
@@ -133,7 +133,7 @@
 {| style="border-spacing:0;width:6.2611in;"
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 || [[https://imgur.com/sMLnyFC.png]]
-|| [[https://imgur.com/HAIjzQ1]]
+|| [[https://imgur.com/HAIjzQ1.png]]
 |- style="border:0.5pt solid #00000a;padding-top:0in;padding-bottom:0in;padding-left:0.0785in;padding-right:0.075in;"
 || Step 2 (all panels). Connect the USB port into the Scorebug (any free USB plug)
 || Step3: Use the Scorebug Setting in XSplit
